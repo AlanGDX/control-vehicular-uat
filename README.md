@@ -426,7 +426,7 @@ El diseño, desarrollo y documentación del sistema siguen buenas prácticas de 
 | **Manual de Usuario (PDF / Markdown)** | Guía operativa y administrativa paso a paso por rol con capturas reales, FAQ y glosario (v1.0.0) | [docs/MANUAL_USUARIO.pdf](docs/MANUAL_USUARIO.pdf) · [MANUAL_USUARIO.md](MANUAL_USUARIO.md) |
 | **Documentación técnica del Backend** | API `google.script.run` (17 funciones públicas), esquema de hojas, roles y reglas de negocio | [BACKEND.md](BACKEND.md) |
 | **Documentación técnica del Frontend** | Arquitectura SPA (7 plantillas HTML), tokens visuales, matriz de integración y lector QR | [FRONTEND.md](FRONTEND.md) |
-| **Video demostrativo** | Demostración funcional y evidencias de campo del Hackatón | `<URL_DEMO_O_VIDEO>` |
+| **Video demostrativo** | Demostración funcional y evidencias de campo del Hackatón | [Demo](https://github.com/AlanGDX/control-vehicular-uat/releases/download/v1.0/Video-demostrativo.mp4) |
 
 ---
 
